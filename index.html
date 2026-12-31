@@ -421,7 +421,7 @@ function drawStrip() {
     x.restore();
   });
   const title = stars === N ? CONFIG.titles.all : stars >= N / 2 ? CONFIG.titles.half : CONFIG.titles.low;
-  const date = new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' });
+  const date = '02/01/2027';
   const fy = H - foot; x.fillStyle = F.fg; x.textAlign = 'center';
   x.font = '30px "Bowlby One",Impact,sans-serif'; x.fillText(title, W / 2, fy + 58);
   x.font = '19px "Special Elite","Courier New",monospace'; x.fillText(CONFIG.names + '  ·  ' + date, W / 2, fy + 92);
